@@ -1,5 +1,6 @@
 ---
 title: IndexedDB
+status: new
 comments: true
 tags:
     - Storage
