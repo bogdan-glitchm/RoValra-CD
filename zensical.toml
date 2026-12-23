@@ -1,4 +1,4 @@
-`[project]
+[project]
 site_url = "https://bogdan-glitchm.github.io/RoValra-CD/"
 site_name = "RoValra Contributor Documentation"
 site_description = "By contributors, for new contributors"
@@ -214,4 +214,3 @@ html = "custom/html"
 
 [project.markdown_extensions.pymdownx.emoji.options]
 custom_icons = ["overrides/.icons"]
-`
