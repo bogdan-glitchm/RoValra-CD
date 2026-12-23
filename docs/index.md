@@ -8,6 +8,15 @@ title: RoValra CD
 
 ## Contents
 
+* **Contributions**
+    - [Adding yourself](contributors/adding-yourself.md)
+
+* **Storage**
+    - [IndexedDB](storage/indexeddb.md)
+
+* **Translators**
+    - [Adding yourself](translators/adding-yourself.md)
+
 * **Reading Settings**
     - [Unified API](reading-settings/unified.md)
     - [Chrome Storage](reading-settings/chrome-storage.md)
@@ -21,8 +30,13 @@ title: RoValra CD
     - [Using icons in HTML](icons/icons-in-html.md)
     - [Using icons in JavaScript](icons/icons-in-js.md)
 
+* **User Interfaces**
+    - [Using JSX/TSX](ui/tsx.md)
+
 * **Terms of Service**
     - [Project Licensing Notice](tos/license.md)
     - [Extension Privacy Policy](tos/privacy-policy.md)
     - [RoValra API Terms of Use](tos/api-tos.md)
-    - [RoValra API Privacy Policy](tos/api-privacy-policy.md)
+
+<br>
+<p style="text-align: center; font-size: 0.8em;">Special thanks to the authors: bogdan-glitchm, auggeeo</small>

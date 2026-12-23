@@ -1,6 +1,5 @@
 ---
 title: Using icons in HTML
-status: new
 comments: true
 tags:
     - Icons

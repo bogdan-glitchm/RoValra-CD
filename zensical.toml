@@ -18,6 +18,10 @@ nav = [
   
   ] },
 
+  { "Storage" = [
+    "storage/indexeddb.md"
+  ] },
+
   { "Translators" = [
     { "Adding yourself" = "translators/adding-yourself.md" }
   
@@ -39,12 +43,16 @@ nav = [
     "icons/icons-in-js.md"
   ]},
 
+  {"User Interfaces" = [
+    "ui/tsx.md"
+  ]},
+
   {"Terms of Service" = [
     "tos/license.md",
     "tos/privacy-policy.md",
     "tos/api-tos.md",
-    "tos/api-privacy-policy.md"
   ]}
+
 ]
 
 extra_css = ["style/icons.css"]

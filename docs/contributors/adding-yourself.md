@@ -32,3 +32,10 @@ export const CONTRIBUTOR_USER_IDS = [
     'Roblox UID', // your_gh_username
 ];
 ```
+
+Then, add yourself as a contributor to a feature by adding your user ID as a string to the `contributors` key in the feature's setting (as mentioned in CONTRIBUTING.md).
+
+!!! tip "Does your feature not have a setting?"
+    If the feature you made or significantly contributed to does not have a setting, you can add your contributions to the `otherContributions.ts` file, following the model set by the existing entries.
+    
+    You will need to include a title and description for your contribution into the English locale file, as `otherContributions.ts` uses locale keys.
